@@ -1,0 +1,5 @@
+Perfect — let’s do a step-by-step setup of Razorpay in a Node.js + Express application. I’ll include installation, config, and a minimal integration example.
+
+1️⃣ Install Razorpay Node SDK
+
+In your project folder, run:

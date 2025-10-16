@@ -1,0 +1,20 @@
+//   "scripts": {
+//     "test": "echo \"Error: no test specified\" && exit 1",
+//     "dev": "env-cmd -f .env.dev nodemon src/index.ts",
+//     "start": "env-cmd -f .env.prod node dist/index.js",
+//     "build": "tsc",
+//     "prod": "npm run build && npm start"
+//   },
+
+
+
+
+
+//NPM INSTALL RAZORPAY 
+//npm install --save-dev @types/razorpay
+
+
+Razorpay works in two steps:
+
+1) Create an order (server-side)
+2) Capture payment (client-side or server-side)
